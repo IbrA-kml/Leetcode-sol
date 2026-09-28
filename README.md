@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
+| [0792-binary-search](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0792-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0049-group-anagrams) |
+## Binary Search
+|  |
+| ------- |
+| [0792-binary-search](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0792-binary-search) |
 <!---LeetCode Topics End-->
