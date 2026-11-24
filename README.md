@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0128-longest-consecutive-sequence) |
 | [0792-binary-search](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0792-binary-search) |
 ## Hash Table
@@ -52,4 +53,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0226-invert-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
