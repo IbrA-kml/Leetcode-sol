@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0695-max-area-of-island) |
 | [0792-binary-search](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0792-binary-search) |
+| [1036-rotting-oranges](https://github.com/IbrA-kml/Leetcode-sol/tree/master/1036-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0695-max-area-of-island) |
+| [1036-rotting-oranges](https://github.com/IbrA-kml/Leetcode-sol/tree/master/1036-rotting-oranges) |
 ## Tree
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0226-invert-binary-tree) |
 | [0695-max-area-of-island](https://github.com/IbrA-kml/Leetcode-sol/tree/master/0695-max-area-of-island) |
+| [1036-rotting-oranges](https://github.com/IbrA-kml/Leetcode-sol/tree/master/1036-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
