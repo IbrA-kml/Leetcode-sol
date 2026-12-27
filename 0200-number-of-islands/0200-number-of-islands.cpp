@@ -7,7 +7,7 @@ public:
 
         if(i != grid.size()-1) dfs(grid, vis, i+1, j);
         if(i != 0) dfs(grid, vis, i-1, j);
-        if(j != grid[0].size()) dfs(grid, vis, i, j+1);
+        if(j != grid[0].size()-1) dfs(grid, vis, i, j+1);
         if(j != 0) dfs(grid, vis, i, j-1);
     }
     int numIslands(vector<vector<char>>& grid) {
